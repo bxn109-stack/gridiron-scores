@@ -1,27 +1,27 @@
 # Basketball Claude Model
 
-Updated 2026-12-22T19:28Z. Claude's own algorithm from box-score data only (possessions, efficiency, pace, four factors, rest). Tuned on early seasons, scored walk-forward on later seasons it never saw. Gated: it is labeled unvalidated and moves no chance until the spread gate passes. Break-even at −110 is 52.4%.
+Updated 2026-12-23T19:09Z. Claude's own algorithm from box-score data only (possessions, efficiency, pace, four factors, rest). Tuned on early seasons, scored walk-forward on later seasons it never saw. Gated: it is labeled unvalidated and moves no chance until the spread gate passes. Break-even at −110 is 52.4%.
 
 ## NBA
 
-Settings `{"k": 0.04, "kp": 0.03, "regress": 0.7, "hca": 3.0, "b2b": -2.65}`; 5726 of 5726 games had box totals.
+Settings `{"k": 0.04, "kp": 0.03, "regress": 0.7, "hca": 3.0, "b2b": -2.65}`; 5729 of 5729 games had box totals.
 - Test seasons 2025–2026: 49.53% against the closing spread (1070 games), 67.23% winners, 51.21% on totals (1070); margin miss 11.25 vs the close's 11.21
-- Gate: **FAIL** (no reliable gain over the closing line (log-loss gain -0.0002, t = -0.19)); games with a closing line: 2812
-- 30 teams rated this season; players with box scores: 436
+- Gate: **FAIL** (no reliable gain over the closing line (log-loss gain -0.0002, t = -0.19)); games with a closing line: 2815
+- 30 teams rated this season; players with box scores: 435
 
 ## MBB
 
-Settings `{"k": 0.11, "kp": 0.03, "regress": 0.85, "hca": 3.0, "b2b": -1.36}`; 27705 of 27723 games had box totals.
+Settings `{"k": 0.11, "kp": 0.03, "regress": 0.85, "hca": 3.0, "b2b": -1.36}`; 27792 of 27810 games had box totals.
 - Test seasons 2025–2026: 50.63% against the closing spread (4766 games), 71.88% winners, 49.5% on totals (4790); margin miss 9.34 vs the close's 8.86
-- Gate: **FAIL** (not enough games with a closing line); games with a closing line: 12596
-- 705 teams rated this season; players with box scores: 7506
+- Gate: **FAIL** (not enough games with a closing line); games with a closing line: 12671
+- 708 teams rated this season; players with box scores: 7558
 
 ## WBB
 
-Settings `{"k": 0.11, "kp": 0.06, "regress": 0.85, "hca": 3.0, "b2b": 0.0}`; 26287 of 26313 games had box totals.
+Settings `{"k": 0.11, "kp": 0.06, "regress": 0.85, "hca": 3.0, "b2b": 0.0}`; 26324 of 26350 games had box totals.
 - Test seasons 2025–2026: 50.8% against the closing spread (811 games), 76.75% winners, 47.61% on totals (796); margin miss 9.81 vs the close's 9.82
-- Gate: **FAIL** (not enough games with a closing line); games with a closing line: 1085
-- 650 teams rated this season; players with box scores: 6578
+- Gate: **FAIL** (not enough games with a closing line); games with a closing line: 1088
+- 652 teams rated this season; players with box scores: 6587
 
 ## WNBA
 
