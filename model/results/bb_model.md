@@ -1,10 +1,10 @@
 # Basketball Ledger Model
 
-Updated 2026-12-25T18:50Z. The football Ledger Model's engine on basketball: walk-forward points ratings; settings tuned on early seasons, scored on later seasons never seen while tuning, against ESPN's closing lines. Break-even at −110 is 52.4%.
+Updated 2026-12-26T17:44Z. The football Ledger Model's engine on basketball: walk-forward points ratings; settings tuned on early seasons, scored on later seasons never seen while tuning, against ESPN's closing lines. Break-even at −110 is 52.4%.
 
 ## NBA
 
-Seasons on disk [2023, 2024, 2025, 2026, 2027]; 2830 games with a closing line. Tuned on 2023–2024, tested on 2025–2026. Settings `{"k": 0.03, "kt": 0.04, "regress": 0.8, "hfa": 3.0, "cap": 30}`.
+Seasons on disk [2023, 2024, 2025, 2026, 2027]; 2835 games with a closing line. Tuned on 2023–2024, tested on 2025–2026. Settings `{"k": 0.03, "kt": 0.04, "regress": 0.8, "hfa": 3.0, "cap": 30}`.
 - Average miss on the margin, test seasons: model 11.72 pts vs closing line 11.21 pts (1070 games)
 - Spread gate: **FAIL** (no reliable gain over the closing line (log-loss gain -0.0005, t = -0.45))
 - Total gate: **FAIL** (the model's edge has the wrong sign)

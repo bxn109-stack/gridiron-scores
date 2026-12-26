@@ -1,13 +1,13 @@
 # Basketball Claude Model
 
-Updated 2026-12-25T18:50Z. Claude's own algorithm from box-score data only (possessions, efficiency, pace, four factors, rest). Tuned on early seasons, scored walk-forward on later seasons it never saw. Gated: it is labeled unvalidated and moves no chance until the spread gate passes. Break-even at −110 is 52.4%.
+Updated 2026-12-26T17:45Z. Claude's own algorithm from box-score data only (possessions, efficiency, pace, four factors, rest). Tuned on early seasons, scored walk-forward on later seasons it never saw. Gated: it is labeled unvalidated and moves no chance until the spread gate passes. Break-even at −110 is 52.4%.
 
 ## NBA
 
-Settings `{"k": 0.04, "kp": 0.03, "regress": 0.7, "hca": 3.0, "b2b": -2.65}`; 5744 of 5744 games had box totals.
+Settings `{"k": 0.04, "kp": 0.03, "regress": 0.7, "hca": 3.0, "b2b": -2.65}`; 5749 of 5749 games had box totals.
 - Test seasons 2025–2026: 49.53% against the closing spread (1070 games), 67.23% winners, 51.21% on totals (1070); margin miss 11.25 vs the close's 11.21
-- Gate: **FAIL** (no reliable gain over the closing line (log-loss gain -0.0002, t = -0.19)); games with a closing line: 2830
-- 30 teams rated this season; players with box scores: 438
+- Gate: **FAIL** (no reliable gain over the closing line (log-loss gain -0.0002, t = -0.19)); games with a closing line: 2835
+- 30 teams rated this season; players with box scores: 437
 
 ## MBB
 
